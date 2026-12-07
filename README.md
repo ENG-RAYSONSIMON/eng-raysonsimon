@@ -20,7 +20,7 @@
 - 📱 Ship **Android apps** and React Native apps
 - 🔌 Design **APIs and databases** with Node, Express, Django and PostgreSQL
 - 🐳 Run everything in **Docker**, from local development to production
-- 🌱 Currently learning: **testing, CI/CD and AI-assisted development**
+- 🌱 automation: **testing, CI/CD and AI-assisted development**
 
 ## 💼 Professional work
 
